@@ -1,1 +1,45 @@
-/* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    @apply antialiased;
+}
+
+
+
+.animate.visible {
+    opacity: 1;
+    transform: translateX(0);
+    transform: translateY(0);
+    transform: scale(1);
+    transform: rotate(0deg);
+    transition: all 0.5s ease-out;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: scale(0.95);
+}
+
+.slide-up {
+    transform: translateY(50px);
+}
+
+.slide-left {
+    transform: translateX(-50px);
+}
+
+.slide-right {
+    transform: translateX(50px);
+}
+
+.zoom-in {
+    transform: scale(0.90);
+    opacity: 0;
+}
+
+.flip {
+    transform: rotateY(180deg);
+}

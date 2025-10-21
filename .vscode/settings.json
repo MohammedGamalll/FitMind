@@ -1,0 +1,29 @@
+{
+  // Treat TypeScript/TSX/JS/JSX files as HTML for Tailwind IntelliSense (useful for inline templates)
+  "tailwindCSS.includeLanguages": {
+    "typescript": "html",
+    "typescriptreact": "html",
+    "javascript": "html",
+    "javascriptreact": "html",
+    "html": "html"
+  },
+
+  // Enable Emmet in TS files (helps with class name completions sometimes)
+  "emmet.includeLanguages": {
+    "typescript": "html",
+    "typescriptreact": "html",
+    "javascript": "html",
+    "javascriptreact": "html"
+  },
+
+  // Ensure suggestions inside string literals (class="...") are shown
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+
+  // Tailwind extension tweaks
+  "tailwindCSS.emmetCompletions": true,
+  "tailwindCSS.validate": true
+}
